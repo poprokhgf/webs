@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Языковые курсы</title>
+	<link rel="stylesheet" href="styles.css">
+	<link rel="stylesheet" href="styles_records.css">
+</head>
+<body>
+	<div class="container">
+		<div class="panel">
+			<img src="logo_cats.png" alt="logo">
+			<p>Языковые курсы</p>
+		</div>
+		<form id="form" action="">
+			
+		</form>
+	</div>
+     <form id="form" action="">
+     <label for="name">Ваше имя:</label>
+	 <input type="text" placeholder="Ivan" name="name" id="name"> 
+	 <label for="surename">Ваша фамилия:</label>
+	 <input type="text" placeholder="Ivanov" surename="surename" id="surename">
+	 <label for="age">Возраст:</label>
+	 <input type="number" placeholder="14" age="age" id="age">
+     <label for="time">Выбирете время урока</label>
+	 <input type="time" placeholder="--:--" time="time" id="time">
+	 <label for="date">ВЫбирете дату урока</label>
+	 <input type="date" placeholder="дд.мм.гггг" date="date" id="date">
+     <input class="btn" type="submit" value="Записатся">
+
+	 </form>
+	<!-- Контейнер для отображения предыдущих записей -->
+	<div class="records-container">
+		<h2>Предыдущие регистрации</h2>
+		<div id="records-list"></div>
+	</div>
+<script src="script.js"></script>
+</body>
+</html>
